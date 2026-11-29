@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import tokens from '../tokens.json'
 import './App.css'
 import {
@@ -7,13 +7,15 @@ import {
   Input,
   Modal,
   Select,
+  ThemeToggle,
   Toast,
+  useTheme,
   useToast,
 } from './components'
 
 export default function App() {
   // Light mode by default
-  const [theme, setTheme] = useState('light')
+  const { theme } = useTheme()
 
   // Interactive Form Playground state
   const [formValues, setFormValues] = useState({
@@ -150,15 +152,7 @@ export default function App() {
             <a href="#toasts">Toasts</a>
           </nav>
 
-          <button
-            type="button"
-            className="ds-theme-toggle"
-            onClick={toggleTheme}
-            aria-label="Toggle light or dark theme"
-          >
-            <span>{theme === 'light' ? '🌙' : '☀️'}</span>
-            <span>{theme === 'light' ? 'Dark Mode' : 'Light Mode'}</span>
-          </button>
+<ThemeToggle />
         </div>
       </header>
 
@@ -191,10 +185,12 @@ export default function App() {
                 <div className="ds-stat-value">{spacingEntries.length}</div>
                 <div className="ds-stat-label">Spacing Scale Tokens</div>
               </div>
-              <div className="ds-stat-card">
-                <div className="ds-stat-value">6</div>
-                <div className="ds-stat-label">Core UI Components</div>
-              </div>
+<div className="ds-stat-card">
+  <div className="ds-stat-value" style={{ textTransform: 'capitalize' }}>
+    {theme}
+  </div>
+  <div className="ds-stat-label">Active Persisted Theme</div>
+</div>
             </div>
           </div>
         </section>
