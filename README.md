@@ -143,13 +143,17 @@ import {
   useToast,
 } from './components'
 
+| `ThemeProvider` & `useTheme` | Global light/dark theme context with `localStorage` persistence, OS preference fallback, and zero-flash startup |
+| `ThemeToggle` | Accessible toggle button connected to `ThemeContext` |
+
 ## ✅ Checklist
 
-- [x] `tokens.json` file with colors, fonts, and spacing
-- [x] Demo page displaying token values visually in responsive grids
-- [x] CSS variables defined in a global stylesheet (`src/styles/tokens.css`)
-- [x] Light/Dark theme toggle (Light Mode by default)
-- [x] Deployed to GitHub Pages
+- [x] `tokens.json` with core colors, fonts, and spacing
+- [x] Global CSS variables in `src/styles/tokens.css` (zero hardcoded component colors)
+- [x] `Button`, `Input`, and `Select` components with CSS Modules & error states
+- [x] `Card`, `Modal`, and `Toast` components with keyboard accessibility & queue deduplication
+- [x] `ThemeContext` (`ThemeProvider`, `useTheme`) and `ThemeToggle` with `localStorage` persistence & no-flash script
+- [x] All components exported from `src/components/index.js`
 
 ---
 
