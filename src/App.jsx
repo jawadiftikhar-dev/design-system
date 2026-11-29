@@ -14,7 +14,6 @@ import {
 } from './components'
 
 export default function App() {
-  // Light mode by default
   const { theme } = useTheme()
 
   // Interactive Form Playground state
@@ -35,14 +34,6 @@ export default function App() {
 
   // Toast queue hook
   const { toasts, addToast, removeToast, clearAllToasts } = useToast()
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme)
-  }, [theme])
-
-  const toggleTheme = () => {
-    setTheme((prev) => (prev === 'light' ? 'dark' : 'light'))
-  }
 
   const handleCopy = (text) => {
     navigator.clipboard?.writeText(text)
@@ -152,7 +143,7 @@ export default function App() {
             <a href="#toasts">Toasts</a>
           </nav>
 
-<ThemeToggle />
+          <ThemeToggle />
         </div>
       </header>
 
@@ -185,12 +176,15 @@ export default function App() {
                 <div className="ds-stat-value">{spacingEntries.length}</div>
                 <div className="ds-stat-label">Spacing Scale Tokens</div>
               </div>
-<div className="ds-stat-card">
-  <div className="ds-stat-value" style={{ textTransform: 'capitalize' }}>
-    {theme}
-  </div>
-  <div className="ds-stat-label">Active Persisted Theme</div>
-</div>
+              <div className="ds-stat-card">
+                <div
+                  className="ds-stat-value"
+                  style={{ textTransform: 'capitalize' }}
+                >
+                  {theme}
+                </div>
+                <div className="ds-stat-label">Active Persisted Theme</div>
+              </div>
             </div>
           </div>
         </section>
