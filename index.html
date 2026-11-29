@@ -1,17 +1,34 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design System — Core Tokens</title>
+    <title>Mehfil Design System — Tokens &amp; Components</title>
+    <link rel="icon" type="image/svg+xml" href="/design-system/favicon.svg" />
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('mehfil-theme')
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.setAttribute('data-theme', theme)
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      })()
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/design-system/assets/index-BtnVOzXx.js"></script>
-    <link rel="stylesheet" crossorigin href="/design-system/assets/index-CIGjeti7.css">
+    <script type="module" crossorigin src="/design-system/assets/index-BxQP_Jha.js"></script>
+    <link rel="stylesheet" crossorigin href="/design-system/assets/index-Czmy4uk2.css">
   </head>
   <body>
     <div id="root"></div>
