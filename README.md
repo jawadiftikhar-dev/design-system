@@ -2,7 +2,7 @@
 
 A modern, accessible React UI component library and design token system built with **React**, **Vite**, **CSS Modules**, and **CSS Custom Properties**. Includes global design tokens, light/dark theme persistence, form controls, layout and feedback components, and an automated Vitest test suite.
 
-- **Live Demo (Netlify):** [https://YOUR-NETLIFY-URL.netlify.app](https://YOUR-NETLIFY-URL.netlify.app)
+- **Live Demo (Netlify):** [https://design-system-app.netlify.app](https://design-system-app.netlify.app)
 - **GitHub Repository:** [https://github.com/jawadiftikhar-dev/design-system](https://github.com/jawadiftikhar-dev/design-system)
 
 ---
