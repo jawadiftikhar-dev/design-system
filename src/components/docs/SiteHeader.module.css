@@ -1,0 +1,212 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  background-color: var(--bg-nav);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.inner {
+  max-width: var(--layout-page);
+  margin: 0 auto;
+  height: var(--layout-header);
+  padding: 0 var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-primary);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.brand:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 4px;
+}
+
+.wordmark {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--text-base);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.version {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.searchButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 44px;
+  width: 260px;
+  padding: 0 var(--space-2) 0 var(--space-3);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-raised);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  text-align: left;
+  transition:
+    border-color var(--motion-fast) var(--motion-ease-out),
+    color var(--motion-fast) var(--motion-ease-out),
+    background-color var(--motion-fast) var(--motion-ease-out);
+}
+
+.searchButton:hover {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.searchButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.searchLabel {
+  flex: 1;
+  line-height: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.searchKbd {
+  height: 24px;
+  font-size: 10px;
+  background-color: var(--bg-subtle);
+}
+
+.download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: 44px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-raised);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+  transition:
+    border-color var(--motion-fast) var(--motion-ease-out),
+    color var(--motion-fast) var(--motion-ease-out),
+    background-color var(--motion-fast) var(--motion-ease-out);
+}
+
+.download:hover {
+  border-color: var(--color-brand-primary);
+  color: var(--accent-text);
+  background-color: var(--accent-soft-bg);
+}
+
+.download:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+  transition:
+    background-color var(--motion-fast) var(--motion-ease-out),
+    color var(--motion-fast) var(--motion-ease-out);
+}
+
+.menuButton:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.menuButton:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.menuButton {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .menuButton {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 1180px) {
+  .searchButton {
+    width: 200px;
+  }
+}
+
+@media (max-width: 860px) {
+  .searchButton {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .searchLabel,
+  .searchKbd {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .inner {
+    padding: 0 var(--space-4);
+    gap: var(--space-2);
+  }
+
+  .wordmark {
+    display: none;
+  }
+
+  .download {
+    width: 44px;
+    padding: 0;
+  }
+
+  .downloadLabel {
+    display: none;
+  }
+
+  .actions {
+    gap: var(--space-1);
+  }
+}

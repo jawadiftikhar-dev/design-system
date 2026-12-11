@@ -1,0 +1,89 @@
+.block {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--bg-code);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--syntax-comment);
+}
+
+.copy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-xs);
+  color: var(--syntax-comment);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition:
+    color var(--motion-fast) var(--motion-ease-out),
+    background-color var(--motion-fast) var(--motion-ease-out);
+}
+
+.copy:hover {
+  color: var(--syntax-text);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.copy:focus-visible {
+  outline: 2px solid var(--syntax-keyword);
+  outline-offset: 1px;
+}
+
+.pre {
+  margin: 0;
+  padding: var(--space-4) var(--space-5);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--syntax-text);
+  tab-size: 2;
+  scrollbar-width: thin;
+  scrollbar-color: var(--syntax-comment) var(--bg-code);
+}
+
+.pre::-webkit-scrollbar-thumb {
+  background-color: var(--syntax-comment);
+  border-color: var(--bg-code);
+}
+
+.pre:focus-visible {
+  outline: 2px solid var(--syntax-keyword);
+  outline-offset: -2px;
+}
+
+.comment {
+  color: var(--syntax-comment);
+  font-style: italic;
+}
+
+.string {
+  color: var(--syntax-string);
+}
+
+.keyword {
+  color: var(--syntax-keyword);
+}
+
+.number {
+  color: var(--syntax-number);
+}

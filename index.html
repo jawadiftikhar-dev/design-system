@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System · Free React UI Components &amp; Design Tokens to Download</title>
+    <meta
+      name="description"
+      content="Download a free, open-source React design system: 15 accessible UI components, design tokens, light and dark themes, and complete documentation. Built with Vite and CSS Modules."
+    />
+    <meta
+      name="keywords"
+      content="free design system, free React components, download UI kit, open source component library, React design system, CSS design tokens, free website template, accessible React components, CSS Modules"
+    />
+    <meta name="author" content="Jawad Iftikhar" />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/design-system/" />
+    <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0E0B" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Design System" />
+    <meta property="og:title" content="Design System · Free React UI Components &amp; Design Tokens" />
+    <meta
+      property="og:description"
+      content="A free, open-source React design system you can download: 15 accessible components, tokens, light/dark themes, and full documentation."
+    />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/design-system/" />
+    <meta property="og:image" content="https://jawadiftikhar-dev.github.io/design-system/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Design System · Free React UI Components &amp; Design Tokens" />
+    <meta
+      name="twitter:description"
+      content="A free, open-source React design system you can download: 15 accessible components, tokens, light/dark themes, and full documentation."
+    />
+    <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/design-system/og.png" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('ds-theme')
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.setAttribute('data-theme', theme)
+          document.documentElement.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      })()
+    </script>
+
+    <!-- Restores the real path after the GitHub Pages 404.html SPA redirect. -->
+    <script>
+      ;(function (location) {
+        if (location.search[1] === '/') {
+          var decoded = location.search
+            .slice(1)
+            .split('&')
+            .map(function (part) {
+              return part.replace(/~and~/g, '&')
+            })
+            .join('?')
+          window.history.replaceState(
+            null,
+            null,
+            location.pathname.slice(0, -1) + decoded + location.hash
+          )
+        }
+      })(window.location)
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Design System",
+            "url": "https://jawadiftikhar-dev.github.io/design-system/",
+            "description": "A free, open-source React design system with documented tokens and accessible UI primitives.",
+            "author": {
+              "@type": "Person",
+              "name": "Jawad Iftikhar",
+              "url": "https://www.jawadiftikhar.com"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Design System",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any",
+            "url": "https://jawadiftikhar-dev.github.io/design-system/",
+            "codeRepository": "https://github.com/jawadiftikhar-dev/design-system",
+            "description": "Free React UI components and design tokens with light and dark themes.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jawad Iftikhar",
+              "url": "https://www.jawadiftikhar.com"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
