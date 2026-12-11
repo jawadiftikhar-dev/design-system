@@ -334,6 +334,11 @@
 
 /* Component index grid ------------------------------------------------------ */
 
+.componentGrid {
+  display: grid;
+  gap: var(--space-4);
+}
+
 .componentCard {
   display: flex;
   flex-direction: column;

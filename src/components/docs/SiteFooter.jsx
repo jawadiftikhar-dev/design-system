@@ -48,7 +48,8 @@ export default function SiteFooter() {
               <div key={section.label} className={styles.column}>
                 <p className={styles.columnLabel}>{section.label}</p>
                 <ul>
-                  {section.items.map((item) => (
+                  {/* Footer columns stay short: five links max, index first. */}
+                  {section.items.slice(0, 5).map((item) => (
                     <li key={item.path}>
                       <Link to={item.path} className={styles.link}>
                         {item.label}
