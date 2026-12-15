@@ -1,5 +1,8 @@
 # Design System
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/design-system-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/design-system-template).
+
 A free, open-source React design system: warm neutral tokens, accessible primitives, and a multi-page documentation site. Download it, read every rule, and make it yours.
 
 - **Live documentation:** https://design-system.jawadiftikhar.com/
@@ -202,17 +205,17 @@ When adding a route, set `usePageMeta` props on the page and add the URL to `sit
 ### GitHub Pages (primary)
 
 Pushes to `main` run `.github/workflows/deploy.yml`: it installs, builds with
-`VITE_BASE=/design-system/`, and publishes `dist/` through GitHub Pages. The
-repository's Pages source must be set to **GitHub Actions**.
+the default base (`/`) and publishes `dist/` through GitHub Pages. The
+repository's Pages source must be set to **GitHub Actions**. The production site
+is served from the root of the custom domain `design-system.jawadiftikhar.com`.
 
 Routing on Pages is handled by the SPA fallback pair:
 
-- `public/404.html` rewrites an unknown path to
-  `/design-system/?/<path>`.
+- `public/404.html` rewrites an unknown path to `/?/<path>`.
 - The inline script in `index.html` restores the real path before React boots.
 
-For a user/organization site (`<user>.github.io`), set `pathSegmentsToKeep = 0`
-in `404.html` and use `VITE_BASE=/`.
+For a project page (`<user>.github.io/<repo>/`), set `VITE_BASE=/<repo>/` and
+`pathSegmentsToKeep = 1` in `404.html`.
 
 ### Netlify (secondary)
 
@@ -246,3 +249,11 @@ MIT © [Jawad Iftikhar](https://www.jawadiftikhar.com). Free to use, modify, and
 - CSS Modules only; no runtime CSS engine.
 - No literal color, spacing, type, radius, shadow, or timing value when a token exists.
 - New components ship with docs and a test when behavior is non-trivial.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Design System and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

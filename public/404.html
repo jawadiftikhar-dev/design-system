@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Redirecting…</title>
     <script>
-      // GitHub Pages SPA fallback: rewrite /design-system/<route> to
-      // /design-system/?/<route>, which index.html turns back into the real path.
+      // GitHub Pages SPA fallback: rewrite /<route> to /?/<route>, which
+      // index.html turns back into the real path. The site is served from the
+      // root of its custom domain, so no path segments are kept. A project-page
+      // deployment (user.github.io/repo/) must set this to 1.
       ;(function () {
         var location = window.location
-        var pathSegmentsToKeep = 1 // the /design-system/ repository segment
+        var pathSegmentsToKeep = 0
 
         location.replace(
           location.protocol +
