@@ -2,8 +2,8 @@
 
 A free, open-source React design system: warm neutral tokens, accessible primitives, and a multi-page documentation site. Download it, read every rule, and make it yours.
 
-- **Live documentation:** https://jawadiftikhar-dev.github.io/design-system/
-- **Repository (download):** https://github.com/jawadiftikhar-dev/design-system
+- **Live documentation:** https://design-system.jawadiftikhar.com/
+- **Repository (download):** https://github.com/jawadiftikhar-dev/design-system-template
 - **Author:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 > **Free to download.** Clone or download the repository, copy what you need, and ship it. No account, no license fee, no paywalled components.
@@ -42,7 +42,7 @@ A free, open-source React design system: warm neutral tokens, accessible primiti
 Requires Node 20 or newer.
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/design-system.git
+git clone https://github.com/jawadiftikhar-dev/design-system-template.git
 cd design-system
 npm install
 npm run dev

@@ -133,7 +133,7 @@ export default function GettingStarted() {
         <CodeBlock
           language="bash"
           filename="terminal"
-          code={`git clone https://github.com/jawadiftikhar-dev/design-system.git
+          code={`git clone https://github.com/jawadiftikhar-dev/design-system-template.git
 cd design-system
 npm install
 npm run dev`}

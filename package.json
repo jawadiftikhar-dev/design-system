@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.1.0",
   "description": "Design System · tokens, accessible React primitives, and documentation.",
-  "homepage": "https://jawadiftikhar-dev.github.io/design-system/",
+  "homepage": "https://design-system.jawadiftikhar.com/",
   "type": "module",
   "scripts": {
     "dev": "vite",

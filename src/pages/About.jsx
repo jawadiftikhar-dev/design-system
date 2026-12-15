@@ -87,11 +87,11 @@ export default function About() {
             <li>
               <strong>Source:</strong>{' '}
               <a
-                href="https://github.com/jawadiftikhar-dev/design-system"
+                href="https://github.com/jawadiftikhar-dev/design-system-template"
                 target="_blank"
                 rel="noreferrer"
               >
-                github.com/jawadiftikhar-dev/design-system
+                github.com/jawadiftikhar-dev/design-system-template
               </a>
             </li>
             <li>

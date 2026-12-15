@@ -4,8 +4,8 @@
 export const SITE = {
   name: 'Design System',
   version: '2.1.0',
-  url: 'https://jawadiftikhar-dev.github.io/design-system',
-  repo: 'https://github.com/jawadiftikhar-dev/design-system',
+  url: 'https://design-system.jawadiftikhar.com',
+  repo: 'https://github.com/jawadiftikhar-dev/design-system-template',
   author: {
     name: 'Jawad Iftikhar',
     website: 'https://www.jawadiftikhar.com',
