@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/design-system-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/design-system-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/design-system.html](https://docs.jawadiftikhar.com/docs/design-system.html) - setup, customisation, deployment and connecting real data.
 
 A free, open-source React design system: warm neutral tokens, accessible primitives, and a multi-page documentation site. Download it, read every rule, and make it yours.
 

@@ -88,6 +88,7 @@ export default function SiteFooter() {
             <a href={SITE.repo} target="_blank" rel="noreferrer">
               Download
             </a>
+                <a href="https://docs.jawadiftikhar.com/docs/design-system.html">Documentation</a>
           </span>
         </div>
       </div>
