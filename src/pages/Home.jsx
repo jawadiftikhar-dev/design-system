@@ -118,9 +118,9 @@ const miniComponents = [
 
 export default function Home() {
   usePageMeta({
-    title: 'Overview',
+    title: 'Free React UI Components & Design Tokens',
     description:
-      'A theme-aware React design system: warm neutral tokens, accessible primitives, and documentation that shows its work.',
+      'A free, open-source React design system: 15 accessible primitives, themeable design tokens and a 26-page documentation site built with React 19 and Vite.',
     path: '/',
   })
 
